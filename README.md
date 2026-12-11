@@ -124,5 +124,3 @@ The starting prices are the previous-close prices in `features/market/data/datas
 RELIANCE ₹1,452.30 · TCS ₹3,215.75 · INFY ₹1,588.40 · HDFCBANK ₹1,001.85 · ICICIBANK ₹1,386.20 · SBIN ₹968.55 · ITC ₹405.10 · LT ₹3,998.65 · BHARTIARTL ₹2,087.45 · AXISBANK ₹1,264.90
 
 The starting wallet balance is **₹10,00,000.00**.
-
-First commit
